@@ -1,0 +1,275 @@
+:root {
+  --bg-main: #f4f6fb;
+  --sidebar-bg: #1e2238;
+  --primary: #4f46e5;
+  --primary-light: #e0e7ff;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --white: #ffffff;
+  --border: #e5e7eb;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 270px;
+  min-height: 100vh;
+}
+
+/* Barra lateral */
+.sidebar {
+  background-color: var(--sidebar-bg);
+  color: var(--white);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.brand-logo {
+  background: var(--primary);
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+.sidebar-promo {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.rocket-icon {
+  min-height: 32px;
+  margin-bottom: 8px;
+}
+
+/* Contenido principal */
+.main-content {
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Añadir nuevas tareas */
+.task-creator {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.task-creator h2 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.creator-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+}
+
+.creator-form input,
+.creator-form select {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-main);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Tablero: Por hacer, En proceso y Completado */
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.kanban-column {
+  background: #eef2f9;
+  padding: 16px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: inline-block;
+}
+
+/* Tarjetas de tareas */
+.task-card {
+  background: var(--white);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.card-top h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.priority {
+  color: #d97706;
+  font-weight: 700;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.scrum-id {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.tag {
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.mini-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0284c7;
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* Panel derecho */
+.right-panel {
+  background: var(--white);
+  border-left: 1px solid var(--border);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.progress-card {
+  text-align: center;
+}
+
+.progress-ring {
+  width: 110px;
+  height: 110px;
+  margin: 16px auto;
+  border-radius: 50%;
+  background: conic-gradient(#10b981 33%, #e5e7eb 0);
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.progress-ring::before {
+  content: "";
+  position: absolute;
+  width: 84px;
+  height: 84px;
+  background: var(--white);
+  border-radius: 50%;
+}
+
+.progress-ring span {
+  position: relative;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.category-list {
+  list-style: none;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.category-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reward-card {
+  background: var(--primary-light);
+  padding: 18px;
+  border-radius: var(--radius);
+  text-align: center;
+  margin-top: auto;
+}
