@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- [PERSONA A - SCRUM-7] Barra lateral -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">TF</div>
+        <span class="brand-name">TaskFlow</span>
+      </div>
+ 
+      <nav class="nav-menu">
+        <a class="nav-item active">Inicio</a>
+        <a class="nav-item">Analítica</a>
+        <a class="nav-item">Configuración</a>
+        <a class="nav-item">Recursos</a>
+      </nav>
+ 
+      <div class="sidebar-promo">
+        <div class="rocket-icon">🚀</div>
+        <p>Optimiza el flujo diario de tu equipo</p>
+      </div>
+    </aside>
+
+    <div class="content-column">
+    <!-- Cabecera -->
+    <header class="header">
+      <div class="topbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <span class="search-placeholder">Buscar tareas...</span>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="notification">
+            <span class="notification-icon">🔔</span>
+            <span class="notification-badge"></span>
+          </div>
+          <div class="user-avatar">JD</div>
+        </div>
+      </div>
+
+      <div class="welcome-banner">
+        <div class="welcome-emoji">👋</div>
+        <div class="welcome-text">
+          <h1 class="welcome-title">¡Hola, equipo!</h1>
+          <p class="welcome-subtitle">Gestiona tus tareas de forma fácil y visual</p>
+        </div>
+        <img class="welcome-illustration" src="paperplane.png" alt="Avión de papel">
+      </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+      <!-- Añadir nuevas tareas -->
+      <section class="task-creator">
+        <h2>Añadir nueva tarea</h2>
+        <form class="creator-form">
+          <input type="text" placeholder="Título de la tarea...">
+          <select>
+            <option value="por-hacer">Por hacer</option>
+            <option value="en-proceso">En proceso</option>
+            <option value="completado">Completado</option>
+          </select>
+          <select>
+            <option value="design">Diseño</option>
+            <option value="dev">Desarrollo</option>
+            <option value="docs">Memoria</option>
+          </select>
+          <button type="submit" class="btn-primary">Añadir</button>
+        </form>
+      </section>
+
+      <!-- Tablero de estados: Por hacer, En proceso y Completado -->
+      <section class="kanban-board">
+        <!-- Por hacer -->
+        <div class="kanban-column">
+          <div class="column-header">
+            <span class="dot"></span>
+            <h3>Por hacer</h3>
+          </div>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4>Memoria</h4>
+              <span class="priority">=</span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id">SCRUM-5</span>
+              <span class="tag"></span>
+              <span class="mini-avatar"></span>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4>Crear estructura HTML</h4>
+              <span class="priority">=</span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id">SCRUM-6</span>
+              <span class="tag"></span>
+              <span class="mini-avatar">G</span>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4>Crear barra lateral</h4>
+              <span class="priority">=</span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id">SCRUM-7</span>
+              <span class="tag"></span>
+              <span class="mini-avatar">GB</span>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4>Diseñar cabecera</h4>
+              <span class="priority">=</span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id">SCRUM-8</span>
+              <span class="tag"></span>
+              <span class="mini-avatar">GB</span>
+            </div>
+          </article>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4>Crear tarjetas de tareas</h4>
+              <span class="priority">=</span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id">SCRUM-9</span>
+              <span class="tag"></span>
+              <span class="mini-avatar">G</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- En proceso -->
+        <div class="kanban-column">
+          <div class="column-header">
+            <span class="dot"></span>
+            <h3>En proceso</h3>
+          </div>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4></h4>
+              <span class="priority"></span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id"></span>
+              <span class="tag"></span>
+              <span class="mini-avatar"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Completado -->
+        <div class="kanban-column">
+          <div class="column-header">
+            <span class="dot"></span>
+            <h3>Completado</h3>
+          </div>
+
+          <article class="task-card">
+            <div class="card-top">
+              <h4></h4>
+              <span class="priority"></span>
+            </div>
+            <div class="card-footer">
+              <span class="scrum-id"></span>
+              <span class="tag"></span>
+              <span class="mini-avatar"></span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    </div>
+
+    <!-- Panel derecho -->
+    <aside class="right-panel">
+      <div class="progress-card">
+        <h3></h3>
+        <div class="progress-ring">
+          <span></span>
+        </div>
+        <p class="progress-caption"></p>
+      </div>
+
+      <div class="categories-card">
+        <h3></h3>
+        <ul class="category-list">
+          <li><span class="dot"></span></li>
+          <li><span class="dot"></span></li>
+          <li><span class="dot"></span></li>
+          <li><span class="dot"></span></li>
+        </ul>
+      </div>
+
+      <div class="reward-card">
+        <span class="trophy"></span>
+        <h4></h4>
+        <p></p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
